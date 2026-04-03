@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "project.project1.app-mergeDebugResources-42:/layout/activity_main.xml",
+        "source": "project.project1.app-main-45:/layout/activity_main.xml"
+    },
+    {
+        "merged": "project.project1.app-mergeDebugResources-42:/layout/item_note.xml",
+        "source": "project.project1.app-main-45:/layout/item_note.xml"
+    },
+    {
+        "merged": "project.project1.app-mergeDebugResources-42:/layout/dialog_note.xml",
+        "source": "project.project1.app-main-45:/layout/dialog_note.xml"
+    }
+]
